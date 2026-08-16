@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A collaborative storytelling prototype created for Punks & Pinstripes.">
+<title>Story Circle | Punks & Pinstripes</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="dashboard">
+<a class="skip-link" href="#main">Skip to content</a>
+<a class="back-to-repo" href="../index.html" aria-label="Back to Punks and Pinstripes repository overview">← BACK TO REPOSITORY</a>
+<a class="collection-home" href="https://lesleylearnification.github.io/Playable-Brands/" aria-label="Home to Playable Brands collection">HOME</a>
+
+<header class="site-header">
+  <a class="logo-wrap" href="index.html" aria-label="Punks and Pinstripes home">
+    <img src="assets/punks-pinstripes-logo.png" alt="Punks and Pinstripes">
+  </a>
+  <div class="header-manifesto">“WE DON'T FOLLOW THE MAP.<br>WE DRAW OVER IT.”</div>
+  <div class="profile-chip"><strong>WELCOME, PUNK #27</strong><br><small>NYC STORY CELL</small></div>
+</header>
+
+<div class="site-shell"><aside class="sidebar"><div class="nav-title">MAKE SOME NOISE</div><nav class="nav-list" aria-label="Main navigation"><a class="nav-link active" href="index.html"><span class="nav-icon">⌁</span>DASHBOARD</a><a class="nav-link" href="index.html#story-circle"><span class="nav-icon">✎</span>STORY CIRCLE</a><a class="nav-link" href="stories.html"><span class="nav-icon">◉</span>STORY WALL</a><a class="nav-link" href="museum.html"><span class="nav-icon">✦</span>80s RELIC ROOM</a></nav><div class="sidebar-note">NO TITLES.<br>NO EGO.<br>JUST GOOD HUMANS<br>TELLING THE TRUTH.</div></aside><main id="main" class="main">
+<section class="hero">
+  <div class="panel"><div class="panel-title pink"><span>THE STORY CIRCLE</span><span>NYC</span></div>
+    <div class="panel-body">
+      <div class="kicker">4 punks. 4 hidden fragments. 1 glorious collision.</div>
+      <h1 class="big-title">STORIES WORTH<br>BREAKING THE RULES FOR.</h1>
+      <p class="lede">Write one piece. See none of the others. When the final Punk submits, the whole story detonates into view. Then the community decides why it could only have come from Punks &amp; Pinstripes.</p>
+      <div class="actions"><a class="btn yellow" href="#story-circle">START A STORY</a><a class="btn ghost" href="stories.html">VISIT THE WALL</a></div>
+    </div>
+  </div>
+  <div class="panel"><div class="panel-title"><span>THE UN-RULES</span></div><div class="panel-body">
+    <div class="taped"><strong>DO:</strong><p>Write honestly. Get specific. Leave room for the next Punk to wreck your plan.</p></div>
+    <br><div class="taped"><strong>DON'T:</strong><p>Polish it into a keynote. Explain yourself. Try to sound impressive.</p></div>
+  </div></div>
+</section>
+
+<section id="story-circle" class="story-grid">
+  <div class="panel story-game-panel"><div class="panel-title"><span>ACTIVE STORY CIRCLE</span><span id="statusText">READY</span></div>
+    <div class="panel-body">
+      <div class="progress-row" id="progressRow"></div>
+      <div id="gameArea">
+        <div class="prompt-card" id="setupCard">
+          <span class="prompt-label">OPEN A NEW CIRCLE</span>
+          <div class="field"><label for="punkCount">HOW MANY PUNKS?</label>
+            <select id="punkCount"><option value="4">4 Punks</option><option value="5">5 Punks</option><option value="6">6 Punks</option></select>
+          </div>
+          <div class="field"><label for="storyTitle">SECRET WORKING TITLE</label><input id="storyTitle" maxlength="60" placeholder="Example: The Tuesday Everything Broke"></div>
+          <button class="btn yellow" id="startBtn">START THE CIRCLE →</button>
+        </div>
+        <div class="prompt-card" id="writeCard" hidden>
+          <span class="prompt-label" id="turnLabel">YOUR TURN</span>
+          <div class="prompt-text" id="promptText"></div>
+          <textarea id="storyEntry" maxlength="1000" placeholder="Write your part here..."></textarea>
+          <p class="help"><span id="charCount">0</span>/1000. The earlier fragments are hidden. Trust the collision.</p>
+          <div class="actions"><button class="btn" id="submitPartBtn">LOCK IT IN →</button></div>
+        </div>
+        <div class="prompt-card" id="passCard" hidden>
+          <span class="prompt-label">FRAGMENT LOCKED</span>
+          <div class="prompt-text">Pass the device to the next Punk. No peeking. No briefing. No context.</div>
+          <button class="btn cyan" id="nextPunkBtn">I'M THE NEXT PUNK →</button>
+        </div>
+        <div id="revealCard" hidden></div>
+      </div>
+    </div>
+  </div>
+  <aside class="panel status-panel"><div class="panel-title pink"><span>STORY CIRCLE STATUS</span></div><div class="panel-body status-board">
+    <div class="avatar-row" id="avatarRow" aria-label="Story Circle status"></div>
+  </div></aside>
+</section>
+</main></div>
+<div class="toast" id="toast"></div><footer class="footer">PROTOTYPE BY LESLEY SCOTT · LEARNIFY GAMES · BUILT FOR PLAYTESTING</footer>
+<script src="app.js"></script></body></html>

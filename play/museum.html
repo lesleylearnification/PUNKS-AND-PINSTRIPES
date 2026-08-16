@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The 80s Relic Room: ten cultural fragments, remixed every visit.">
+<title>80s Relic Room | Punks & Pinstripes</title><link rel="stylesheet" href="styles.css"></head>
+<body data-page="museum" class="relic-room-page">
+<a class="back-to-repo" href="../index.html" aria-label="Back to Punks and Pinstripes repository overview">← BACK TO REPOSITORY</a>
+<a class="skip-link" href="#relic-grid">Skip to relics</a>
+<main class="relic-room-shell">
+  <section class="relic-hero" aria-labelledby="relic-title">
+    <div class="relic-actions" aria-label="Relic Room actions">
+      <button id="remixBtn" class="relic-action">▶▶ REMIX</button>
+      <a href="index.html#story-circle" class="relic-action">◀◀ BACK</a>
+    </div>
+    <div class="relic-title-wrap">
+      <div class="relic-eyebrow">THE</div>
+      <h1 id="relic-title"><span>80s</span> <b>RELIC</b> ROOM</h1>
+      <p class="relic-subtitle">CLIMB THE SECOND MOUNTAIN</p>
+      <p class="relic-remix-copy">10 RELICS. 10 SCENES.<br>A DIFFERENT ’80s EVERY TIME.</p>
+    </div>
+    <div class="relic-hero-collage" aria-hidden="true"></div>
+  </section>
+
+  <section class="relic-content">
+    <div id="relic-grid" class="relic-grid" aria-live="polite" aria-label="Ten randomly selected 1980s relics"></div>
+    <aside id="relic-detail" class="relic-detail" aria-live="polite">
+      <div class="detail-kicker" id="detailCategory">SELECT A RELIC</div>
+      <h2 id="detailTitle">EVERY OBJECT HAS A STORY.</h2>
+      <div id="detailVisual" class="detail-visual"><div class="fallback-poster"><span>CLICK</span><strong>A RELIC</strong></div></div>
+      <p id="detailBody">Choose any Polaroid to open a larger view, its story, why it matters, and credible places to go deeper.</p>
+      <div id="detailMeaning" class="detail-meaning"></div>
+      <div class="detail-sources"><h3>GO DEEPER</h3><ul id="detailSources"></ul></div>
+    </aside>
+  </section>
+  <footer class="relic-footer"><span>COLLECT. LEARN. REMEMBER.</span><span>EVERY OBJECT HAS A STORY.</span></footer>
+</main>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script><script src="relics.js"></script></body></html>
